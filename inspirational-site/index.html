@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d18">
+    <meta name="description" content="A small pause for a brighter perspective. Find a thought to carry with you from Optimistic Impulse.">
+    <title>Optimistic Impulse — A thought for today</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="page-glow page-glow-top" aria-hidden="true"></div>
+    <div class="page-glow page-glow-bottom" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Optimistic Impulse home">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span>optimistic<span class="brand-light">impulse</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#daily">Today’s thought</a>
+        <a href="#about">The why</a>
+        <a href="#videos">Watch</a>
+      </nav>
+      <a class="header-cta" href="#daily">Find your spark <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="home">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> A little light for your next step</div>
+          <h1 id="hero-title">A brighter thought.<br><span>A bolder you.</span></h1>
+          <p class="hero-intro">The right words can shift your whole perspective. Take a breath, find a thought that speaks to you, and carry it into what comes next.</p>
+          <a class="button button-primary" href="#daily">Get today’s thought <span aria-hidden="true">↓</span></a>
+          <div class="hero-note"><span class="sparkle" aria-hidden="true">✳</span> A fresh perspective, whenever you need one.</div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Sunrise over a quiet mountain landscape">
+          <div class="art-orbit orbit-one"></div>
+          <div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="art-mountain mountain-back"></div>
+          <div class="art-mountain mountain-front"></div>
+          <div class="art-label"><span class="label-line"></span><span>MAKE ROOM<br>FOR POSSIBILITY</span></div>
+          <div class="art-caption">Somewhere, a new beginning<br>is already taking shape.</div>
+        </div>
+      </section>
+
+      <section class="quote-section section-wrap" id="daily" aria-labelledby="quote-heading">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-dot"></span> Your moment of momentum</div>
+            <h2 id="quote-heading">A thought to <span>keep close.</span></h2>
+          </div>
+          <div class="today-tag"><span aria-hidden="true">✦</span> YOUR DAILY RESET</div>
+        </div>
+        <article class="quote-card" aria-live="polite">
+          <div class="quote-image" aria-hidden="true">
+            <div class="image-badge"><span>01</span> / A MOMENT FOR YOU</div>
+            <span class="quote-glyph">“</span>
+          </div>
+          <div class="quote-content">
+            <div class="quote-meta"><span class="quote-topic">PERSPECTIVE</span><span class="meta-divider"></span><span class="quote-count" id="quote-count">A thought for today</span></div>
+            <blockquote id="quote-text">The time is always right to do what is right.</blockquote>
+            <div class="quote-author" id="quote-author">Martin Luther King Jr. <span>·</span> Oberlin address, 1964</div>
+            <div class="meaning">
+              <span class="meaning-icon" aria-hidden="true">↗</span>
+              <div><h3>Take it with you</h3><p id="quote-explanation">You don’t have to wait for perfect timing or a grand gesture. A small choice that reflects your values is a meaningful place to begin.</p></div>
+            </div>
+            <div class="quote-actions">
+              <button class="button button-primary" id="another-quote" type="button">Another thought <span aria-hidden="true">↻</span></button>
+              <button class="icon-button" id="save-quote" type="button" aria-pressed="false" aria-label="Save this thought" title="Save this thought"><span aria-hidden="true">♡</span></button>
+              <button class="icon-button" id="copy-quote" type="button" aria-label="Copy this thought" title="Copy this thought"><span aria-hidden="true">⧉</span></button>
+              <span class="copy-status" id="copy-status" role="status" aria-live="polite"></span>
+            </div>
+          </div>
+        </article>
+        <div class="quote-footer"><span><span class="tiny-spark" aria-hidden="true">✳</span> A pause is productive, too.</span><button type="button" class="text-button" id="show-saved">Your saved thoughts <span id="saved-count">0</span> <span aria-hidden="true">→</span></button></div>
+        <div class="saved-panel" id="saved-panel" hidden>
+          <div class="saved-panel-heading"><h3>Your saved thoughts</h3><button class="close-saved" id="close-saved" type="button" aria-label="Close saved thoughts">×</button></div>
+          <p class="empty-saved" id="empty-saved">Save a thought you want to come back to. It will be waiting here on this device.</p>
+          <ul id="saved-list"></ul>
+        </div>
+      </section>
+
+      <section class="about-section section-wrap" id="about">
+        <div class="about-image" role="img" aria-label="Golden sunlight reaching through trees"><span class="photo-credit">A little more light, one day at a time</span></div>
+        <div class="about-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> The idea behind the impulse</div>
+          <h2>Small shifts.<br><span>Real forward motion.</span></h2>
+          <p>Optimism isn’t pretending everything is easy. It’s choosing to notice what’s still possible—and giving yourself permission to take one small step toward it.</p>
+          <p>Come here for a reset, a reminder, or simply a kinder voice in the middle of a busy day. No pressure to have it all figured out. Just start where you are.</p>
+          <a class="text-link" href="#daily">Find a thought for right now <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="video-section section-wrap" id="videos">
+        <div class="video-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> More from Optimistic Impulse</div>
+          <h2>A little inspiration,<br><span>in motion.</span></h2>
+          <p>Take a few minutes for a fresh perspective. Explore videos from the Optimistic Impulse channel right here.</p>
+          <a class="button button-outline" href="https://www.youtube.com/@OptimisticImpulse" target="_blank" rel="noopener noreferrer">Visit the YouTube channel <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="video-frame">
+          <div class="video-topline"><span class="video-live-dot"></span> OPTIMISTIC IMPULSE <span class="video-topline-spacer"></span><span class="video-dots" aria-hidden="true">•••</span></div>
+          <iframe class="video-embed" src="https://www.youtube-nocookie.com/embed?listType=user_uploads&amp;list=OptimisticImpulse" title="Optimistic Impulse videos" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+          <div class="video-bottomline"><span>Find a moment that moves you.</span><a href="https://www.youtube.com/@OptimisticImpulse" target="_blank" rel="noopener noreferrer">Watch on YouTube ↗</a></div>
+        </div>
+      </section>
+
+      <section class="closing section-wrap">
+        <span class="closing-mark" aria-hidden="true">✳</span>
+        <p>You don’t need the whole map.<br><span>Just the courage for the next step.</span></p>
+        <a class="button button-primary" href="#daily">Find another thought <span aria-hidden="true">↑</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span><span>optimistic<span class="brand-light">impulse</span></span></a>
+      <span class="footer-note">Made for the moments that matter.</span>
+      <a class="footer-youtube" href="https://www.youtube.com/@OptimisticImpulse" target="_blank" rel="noopener noreferrer">YouTube <span aria-hidden="true">↗</span></a>
+      <span class="copyright">© <span id="year"></span> Optimistic Impulse</span>
+    </footer>
+  </body>
+</html>
