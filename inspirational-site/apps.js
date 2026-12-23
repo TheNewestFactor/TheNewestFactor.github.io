@@ -116,6 +116,7 @@ const elements = {
 let currentThought = 0;
 let lastThought = -1;
 const storageKey = "optimistic-impulse-saved";
+const lastThoughtKey = "optimistic-impulse-last-thought";
 
 function getSavedThoughts() {
   try {
@@ -218,5 +219,28 @@ document.querySelector("#close-saved").addEventListener("click", () => {
 });
 document.querySelector("#year").textContent = String(new Date().getFullYear());
 
-renderThought(0);
+function getInitialThoughtIndex() {
+  let previousIndex = -1;
+
+  try {
+    previousIndex = Number(localStorage.getItem(lastThoughtKey));
+  } catch {
+    // The first thought is still selected if browser storage is unavailable.
+  }
+
+  let nextIndex = Math.floor(Math.random() * thoughts.length);
+  if (thoughts.length > 1 && nextIndex === previousIndex) {
+    nextIndex = (nextIndex + 1) % thoughts.length;
+  }
+
+  try {
+    localStorage.setItem(lastThoughtKey, String(nextIndex));
+  } catch {
+    // The quote can still be randomized when browser storage is unavailable.
+  }
+
+  return nextIndex;
+}
+
+renderThought(getInitialThoughtIndex());
 renderSavedThoughts();
